@@ -1,0 +1,8 @@
+{
+"name":"Starbake Audit",
+"short_name":"Starbake Audit",
+"start_url":"index.html",
+"display":"standalone",
+"background_color":"#ffffff",
+"theme_color":"#5a2e2e"
+}
